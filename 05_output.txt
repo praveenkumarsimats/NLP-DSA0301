@@ -1,0 +1,6 @@
+playing         -> play
+played          -> play
+plays           -> play
+studies         -> studi
+connection      -> connect
+relational      -> relat

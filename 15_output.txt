@@ -1,0 +1,7 @@
+Sentence: the dog sees cat
+Most likely rules:
+S -> NP VP (1.0)
+NP -> Det N (0.8)
+VP -> V NP (0.7)
+NP -> Det N (0.8)
+Rule probability product: 0.448

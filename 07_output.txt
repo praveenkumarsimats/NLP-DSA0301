@@ -1,0 +1,2 @@
+[('The', 'DT'), ('quick', 'JJ'), ('student', 'NN'),
+ ('writes', 'VBZ'), ('Python', 'NNP'), ('programs', 'NNS')]

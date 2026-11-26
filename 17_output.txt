@@ -1,0 +1,5 @@
+Synset: bank.n.01
+Meaning: sloping land (especially the slope beside a body of water)
+
+Synset: bank.n.02
+Meaning: a financial institution that accepts deposits

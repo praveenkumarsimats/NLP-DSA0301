@@ -1,0 +1,3 @@
+Expression: Human(x) AND Mortal(x)
+Parsed: ('AND', ('PRED', 'Human', ['x']),
+ ('PRED', 'Mortal', ['x']))

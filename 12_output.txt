@@ -1,0 +1,2 @@
+Sentence: the boy sees a ball
+Accepted by Earley parser: True

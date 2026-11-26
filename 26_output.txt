@@ -1,0 +1,2 @@
+English: Natural language processing is useful.
+French: Le traitement du langage naturel est utile.

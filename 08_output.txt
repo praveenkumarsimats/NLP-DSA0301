@@ -1,0 +1,1 @@
+[('I', 'PRON'), ('love', 'VERB'), ('Python', 'NOUN')]

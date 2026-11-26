@@ -1,0 +1,9 @@
+Word        Stem
+the         the
+students    student
+are         are
+studying    studi
+languages   languag
+and         and
+playing     play
+games       game

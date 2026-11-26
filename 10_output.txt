@@ -1,0 +1,2 @@
+Initial: [('They', 'NOUN'), ('book', 'NOUN'), ('tickets', 'NOUN'), ('daily', 'NOUN')]
+After rule: [('They', 'NOUN'), ('book', 'VERB'), ('tickets', 'NOUN'), ('daily', 'NOUN')]

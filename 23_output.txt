@@ -1,0 +1,2 @@
+Adjacent sentence overlap: [0.2, 0.17]
+Coherence estimate: 0.19

@@ -1,0 +1,4 @@
+Hello there! -> GREETING
+Can you help me? -> QUESTION
+Please open the file. -> REQUEST
+Thank you. -> THANKS

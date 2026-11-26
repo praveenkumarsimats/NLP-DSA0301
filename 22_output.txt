@@ -1,0 +1,4 @@
+Text: Ravi met Arun. He gave him a book.
+He -> Arun (nearest-name heuristic)
+him -> Ravi (illustrative heuristic)
+Note: Real reference resolution needs context and grammar.

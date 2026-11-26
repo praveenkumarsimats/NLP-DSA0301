@@ -1,0 +1,3 @@
+Example output (requires a valid API key):
+Natural language processing (NLP) helps computers
+understand, interpret, and generate human language.

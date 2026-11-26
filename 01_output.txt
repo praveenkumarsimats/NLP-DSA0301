@@ -1,0 +1,5 @@
+Text: NLP is interesting. Python makes NLP easier.
+Match: <re.Match object; span=(0, 3), match='NLP'>
+Search: NLP
+All words: ['NLP', 'is', 'interesting', 'Python', 'makes', 'NLP', 'easier']
+Email: ['student@example.com']

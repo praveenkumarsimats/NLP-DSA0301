@@ -1,0 +1,3 @@
+Document 1: score=0.632 | Natural language processing studies human language.
+Document 3: score=0.000 | Text retrieval ranks documents for a query.
+Document 2: score=0.000 | Python is used for machine learning.

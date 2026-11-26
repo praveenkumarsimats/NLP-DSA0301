@@ -1,0 +1,4 @@
+Sentence: The student reads a book about Python.
+the student : a person who studies
+a book : a written work
+python : a programming language

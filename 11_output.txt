@@ -1,0 +1,3 @@
+Sentence: the boy sees a ball
+Parse: ['S', ['NP', ['Det', 'the'], ['N', 'boy']],
+ ['VP', ['V', 'sees'], ['NP', ['Det', 'a'], ['N', 'ball']]]]

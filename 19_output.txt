@@ -1,0 +1,4 @@
+Context: He deposited money at the bank.
+Best sense: bank.n.(bank financial institution)
+Definition: a financial institution that accepts deposits
+Overlap score: 1

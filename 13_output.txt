@@ -1,0 +1,10 @@
+Parse tree:
+S
+  NP
+    Det
+      the
+    N
+      cat
+  VP
+    V
+      sleeps

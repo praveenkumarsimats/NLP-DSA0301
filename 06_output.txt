@@ -1,0 +1,2 @@
+Training text: we enjoy natural language processing and we enjoy python
+Generated text: we enjoy python

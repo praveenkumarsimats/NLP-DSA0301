@@ -1,0 +1,5 @@
+walking -> VERB
+slowly  -> ADV
+famous  -> ADJ
+books   -> NOUN-PL
+student -> NOUN
